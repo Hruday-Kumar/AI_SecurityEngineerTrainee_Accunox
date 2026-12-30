@@ -9,8 +9,7 @@ def fetch_books():
         for book in data["works"]:
             title = book.get("title", "Untitled")
             authors = book.get("authors", [])
-            author = authors[0]["name"] 
-            if authors else "Unknown"
+            author = authors[0]["name"] if authors else "Unknown"
             year = book.get("first_publish_year", 0)
             books.append((title, author, year))
         return books
