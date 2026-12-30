@@ -1,0 +1,14 @@
+Machine Learning-A[can code independently]
+I have done a few courses and a bit of project experience in machine learning, and have the idea of how it works intuitively, 
+which makes me confident enough to keep A.
+
+Deep Learning-B[can code under super vision]
+Have technical understanding and knowledge, but lack a bit of experience in handling pytorch and tensorflow fluently,
+but can be coded under supervision and then independently with in no time.
+
+LLM-A[can be coded independently]
+I have an experience of building and designing Local AI chat system in my previous internship, 
+pretty good knowledge on libraries and how to use them.
+
+AI-B[can code under super vision]
+Need a bit of supervision in picking the right choices and approaches, with experience I can do it independently.

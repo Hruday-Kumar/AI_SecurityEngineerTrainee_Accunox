@@ -1,0 +1,10 @@
+Please explain vector databases. If you were to select a vector database for a hypothetical problem (you may define the problem) which one will you choose, and why?
+
+Vector data stores the numbers, which are embeddings.
+And now, what are embeddings? Embeddings are nothing but meaningful vectors that represent a text, a chunk of text, or the meaning of the text.
+These embeddings are stored in the vector database for an easy match between the question vector and the document or vector database. 
+Similarity search is done to find the relevant match and it is retrieved to pass it through an LLM to get a defined answer. 
+
+Now, based on the experience I have worked on a local LLM where I used a Chroma DB. 
+So why did I use Chroma DB is because it runs on a single server, that is my laptop, and it stores metadata with each vector. 
+So I can still open the original file because it contains details such as path, date, and sender, which other databases like FAISS doesn't store, which makes it difficult for it to retrieve the file I am asking about.

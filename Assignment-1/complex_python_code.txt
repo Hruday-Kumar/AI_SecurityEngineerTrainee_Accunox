@@ -1,0 +1,4 @@
+Hi, here is my Python code sample: https://github.com/Hruday-Kumar/python-realtime-vision-sample
+
+It processes live webcam video in a background thread to estimate how open a reader's eyes are, 
+then adjusts text size and screen brightness to match. It comes from a prototype I built.

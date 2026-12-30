@@ -1,0 +1,9 @@
+Project: PlaceMe, a live practice arena for campus placements (group discussions, mock interviews, aptitude tests)
+https://gdarena.placeme.study
+https://placeme.study (marketing page)
+
+Why it's hard:
+
+In a live group discussion, people talk over each other, but feedback is only fair if every sentence is credited to the right person. We run a separate live transcription stream per speaker instead of guessing voices from mixed audio.
+It has to stay up under real-time load. I ramp-tested it with simulated students, found the server crashed at about 60 live at once, traced it to connection retries leaking native audio handles, and fixed it. I also built separate audio workers so live rooms can scale beyond one server.
+Voice data is sensitive: no mic turns on before recorded consent, raw audio is never stored, and AI feedback has to be specific and useful without discouraging a nervous student.

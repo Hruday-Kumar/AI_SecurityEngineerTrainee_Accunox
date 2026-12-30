@@ -1,0 +1,16 @@
+Chatbots are used specfically to answer certain type of questions rather than anything. 
+For example, an LLM can answer to the best of its knowledge available in the public domain or the public data it is trained on, not on the private data thats not available elsewhere.
+A company/product specific chatbots are the LLM that is connected to its specific database,this architectural design is known as RAG(Retrieval Augmented Generation) or fine tuning.
+
+The documents/database of the particular product/company are intially chunked into smaller sections like passages, 
+then these chunks are converted into embeddings(converting text into meaningful numbers), 
+later the embeddings are stored in the vector database.
+
+When a question is asked to a chatbot, 
+the orchestrator does the api calls and adds the chat history, 
+then the question is turned into embeddings(like the chunks), 
+the matching is done against the vectore database and relevant data is retrieved.
+
+The retrieved data is later passed through an LLM to write answer, 
+then it is passed through safety checks and citations, then the answer is displayed.
+
